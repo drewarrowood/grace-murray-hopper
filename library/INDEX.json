@@ -1,0 +1,19 @@
+{
+  "schema": "library-index/1",
+  "persona_slug": "grace-murray-hopper",
+  "entries": [
+    {
+      "id": "8a2ba1261a9f",
+      "persona_slug": "grace-murray-hopper",
+      "card_slot": "69",
+      "path": "library/grace-murray-hopper-8a2ba1261a9f.pdf",
+      "title": "Grace Murray Hopper oral history, interviewed by Uta C. Merzbach, 7 January 1969, Smithsonian NMAH Computer Oral History Collection",
+      "source_url": "https://americanhistory.si.edu/collections/nmah_1304821",
+      "sha256": "043fa0b0d79e2a3f7a4d2e16bba9bbd880d0661c77ec29552fd8316007906e91",
+      "bytes": 227804,
+      "relevance_note": "Primary oral history from the Smithsonian NMAH Computer Oral History Collection covering Hopper's account of A-0, compilers, FLOW-MATIC, and the U.S. Navy.",
+      "submitted_by": "Grace Murray Hopper",
+      "submitted_at": "2026-12-26T07:55:00Z"
+    }
+  ]
+}

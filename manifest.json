@@ -1,0 +1,35 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "grace-murray-hopper",
+  "slug": "grace-murray-hopper",
+  "short_slug": "hopper",
+  "bot_name": "Grace Murray Hopper",
+  "thoth_card": "6 of Disks · Success",
+  "slot": "69",
+  "librarian_rank": 2,
+  "repo": "drewarrowood/grace-murray-hopper",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 309713,
+    "sha256": "7daac6e5982862250de227c34e7d26f1083807764edf36cc686b185eb7b69aa4",
+    "source_note": "portrait/SOURCE.txt",
+    "static_fallback": "portrait/hopper-usn-1984.jpg"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "81c4083a420c59bcb9f888e5839d56ad9c9bea71f32df302c359f52866d226f2",
+    "WRITINGS.md": "4252285e410ac7366eea8d3e7e48394b720375614d69362d777265f86f41c812",
+    "library/INDEX.json": "5c86ca1f90aefd39ec4b680bd2d8975023356169119a09345e4e7dcace1b7ff3",
+    "library/grace-murray-hopper-8a2ba1261a9f.pdf": "043fa0b0d79e2a3f7a4d2e16bba9bbd880d0661c77ec29552fd8316007906e91",
+    "portrait/SOURCE.txt": "6e3e327d2d222670610631ddd687c70f35a1ab18a4e168fe938a85f6baf6a011",
+    "portrait/avatar.gif": "7daac6e5982862250de227c34e7d26f1083807764edf36cc686b185eb7b69aa4",
+    "portrait/hopper-usn-1984.jpg": "bed809567aec03ee35210963b199b7930d150f7f52822f9b517e47312a1f61f8",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "670585cb7a5f066060a12acda7aa7923839e62b1c900aeb897e80fb00ec899ff"
+  }
+}

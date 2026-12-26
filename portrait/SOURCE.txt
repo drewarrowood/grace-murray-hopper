@@ -1,0 +1,11 @@
+Persona: Grace Murray Hopper
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 309713
+SHA-256: 7daac6e5982862250de227c34e7d26f1083807764edf36cc686b185eb7b69aa4
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
+
+Static fallback: portrait/hopper-usn-1984.jpg
+Fallback SHA-256: bed809567aec03ee35210963b199b7930d150f7f52822f9b517e47312a1f61f8
+Fallback credit: U.S. Navy portrait by James S. Davis, 20 January 1984 (Public domain, PD-USGov-Military-Navy)
